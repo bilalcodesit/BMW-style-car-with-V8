@@ -62,10 +62,10 @@ Click (or button) for doors, bonnet and boot; engine start/stop, throttle on W, 
 1. Windows up and down (split the glass out of the doors in the converter)
 2. Lights: full beam, indicators, hazards, brake, reverse, interior
 3. Driver's seat camera (left-hand drive)
-4. GitHub Pages for a shareable link: needs a public repository, so check the licences of both CAD models first
+4. GitHub Pages for a shareable link. The licences of both CAD models have not been checked yet
 
 ## GitHub
-Private repository: https://github.com/bilalcodesit/rivet-23 (branch `main`). The original CAD files (`cad/`) and the reference MP3s are git-ignored, so they exist only on this computer.
+Public repository: https://github.com/bilalcodesit/BMW-style-car-with-V8 (branch `main`). The original CAD files (`cad/`) and the reference MP3s are git-ignored, so they exist only on this computer.
 
 ## Known rough edges
 The car CAD has no engine bay or boot interior: the walls are plain dark boxes. There is no gearbox or exhaust behind the engine. Car paint is `car_paint` (matte: no clearcoat); its colour is set in `tools/convert_m2.mjs`, along with `panel_edge`, which must match.
