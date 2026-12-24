@@ -1,4 +1,4 @@
-# Rivet 23
+# BMW style car with V8
 
 An interactive 3D car in the browser. Click the doors, bonnet and boot to open them, start the engine, and hold W (or the up arrow) to rev it.
 
