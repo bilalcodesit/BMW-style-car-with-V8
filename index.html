@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rivet 23</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<p id="msg" role="status">Loading the car...</p>
+
+<div id="ui" hidden>
+  <div id="panels" aria-label="Open and close">
+    <button data-part="door_L" aria-pressed="false">Left door</button>
+    <button data-part="door_R" aria-pressed="false">Right door</button>
+    <button data-part="bonnet" aria-pressed="false">Bonnet</button>
+    <button data-part="boot" aria-pressed="false">Boot</button>
+  </div>
+
+  <div id="engine">
+    <svg id="revs" viewBox="0 0 120 120" role="img" aria-label="Rev counter">
+      <path class="track" pathLength="80" d="M31.7 88.3A40 40 0 1 1 88.3 88.3"/>
+      <path class="red" pathLength="80" d="M31.7 88.3A40 40 0 1 1 88.3 88.3"/>
+      <g id="ticks"></g>
+      <line id="needle" x1="60" y1="66" x2="60" y2="27"/>
+      <circle cx="60" cy="60" r="4.5"/>
+      <text id="rpm" x="60" y="98">0</text>
+      <text class="unit" x="60" y="108">rpm</text>
+    </svg>
+    <div>
+      <button id="start" aria-pressed="false">Start engine</button>
+      <button id="rev" disabled>Hold to rev</button>
+    </div>
+  </div>
+
+  <div id="views" aria-label="Engine views">
+    <button id="close-up" aria-pressed="false">Engine close-up</button>
+    <button id="inside" aria-pressed="false">See inside</button>
+  </div>
+
+  <button id="quality">Quality: high</button>
+</div>
+
+<script src="audio/v8.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# original CAD download: large, and check its licence before sharing
+cad/
+
+# reference recordings made by other people; the page does not play them
+audio/*.mp3

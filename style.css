@@ -1,0 +1,46 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #15171c; color: #f2f2f4; font: 15px/1.4 system-ui, sans-serif; }
+canvas { display: block; touch-action: none; }
+[hidden] { display: none !important; }
+
+#msg { position: fixed; left: 20px; top: 16px; margin: 0; color: #d5d9e1; pointer-events: none; padding: 6px 10px; background: rgba(20, 22, 27, .72); border-radius: 6px; }
+
+button {
+  font: inherit; color: inherit; cursor: pointer;
+  min-height: 40px; padding: 0 14px;
+  background: rgba(20, 22, 27, .78); border: 1px solid #4a505c; border-radius: 6px;
+  user-select: none; -webkit-user-select: none; touch-action: manipulation;
+}
+button:hover { border-color: #8b93a3; }
+button:focus-visible { outline: 2px solid #7fb0ff; outline-offset: 2px; }
+button[aria-pressed="true"] { background: #e9ecf2; border-color: #e9ecf2; color: #15171c; }
+button:disabled { opacity: .45; cursor: default; border-color: #4a505c; }
+
+#panels { position: fixed; left: 20px; bottom: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+#quality { position: fixed; right: 20px; top: 14px; }
+#views { position: fixed; right: 20px; top: 64px; display: grid; gap: 8px; }
+
+#engine { position: fixed; right: 20px; bottom: 20px; display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 8px; background: rgba(20, 22, 27, .72); border-radius: 10px; }
+#engine div { display: grid; gap: 8px; }
+#rev { touch-action: none; }
+#rev:active:enabled { background: #c8372d; border-color: #c8372d; color: #fff; }
+
+#revs { width: 150px; height: 150px; }
+#revs path { fill: none; stroke-width: 3; }
+#revs .track { stroke: #7a8290; }
+#revs .red { stroke: #e5483d; stroke-dasharray: 0 72 8; }
+#revs #ticks text { font-size: 8px; fill: #d5d9e1; }
+#revs text { text-anchor: middle; dominant-baseline: middle; fill: #f2f2f4; }
+#revs #rpm { font-size: 13px; font-variant-numeric: tabular-nums; }
+#revs .unit { font-size: 7px; fill: #aab0bc; }
+#revs circle { fill: #e9ecf2; }
+#needle { stroke: #e5483d; stroke-width: 2.4; stroke-linecap: round; }
+
+@media (max-width: 720px) {
+  #panels { left: 12px; right: 12px; bottom: 12px; }
+  #panels button { flex: 1 1 40%; }
+  #engine { right: 12px; bottom: 116px; }
+  #revs { width: 112px; height: 112px; }
+  #msg { left: 12px; right: 150px; top: 12px; font-size: 13px; }
+  #quality { right: 12px; top: 10px; }
+  #views { right: 12px; top: 58px; }
+}
